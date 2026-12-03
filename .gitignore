@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+backups/
+
+# Frontend
+node_modules/
+dist/
+dist-ssr/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+backend/.packages/
+
+# Local development tooling
+backend/.dev-packages/
+
+# Local databases, backups and test artifacts
+*.bak
+.coverage
+htmlcov/
+
+# Local development packages
+backend/.dev-packages/
